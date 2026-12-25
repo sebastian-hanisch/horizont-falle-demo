@@ -61,7 +61,7 @@ def wagen_matrices() -> tuple[np.ndarray, np.ndarray]:
 def vier_tank_matrices() -> tuple[np.ndarray, np.ndarray, np.ndarray]:
     """Vier-Tank-System, linearisiert und abgetastet: Matrizen A, B, C wie aus der Textextraktion von Berberich u. a. (2021), Abschnitt V, gelesen.
 
-    Die Zeilenfolge von B ist nicht gegen das Seitenbild der Quelle geprüft; das System dient hier nur als eigene modellbasierte Entsprechung."""
+    Die Zeilenfolge von B ist in der positionstreuen und in der fortlaufenden Textextraktion der PDF gleich; das System dient hier nur als eigene modellbasierte Entsprechung."""
     A = np.array([[0.921, 0.0, 0.041, 0.0], [0.0, 0.918, 0.0, 0.033], [0.0, 0.0, 0.924, 0.0], [0.0, 0.0, 0.0, 0.937]])
     B = np.array([[0.017, 0.001], [0.001, 0.023], [0.0, 0.061], [0.072, 0.0]])
     C = np.array([[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0]])
